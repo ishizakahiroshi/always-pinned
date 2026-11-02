@@ -1,5 +1,6 @@
 import {
   getSettings,
+  initializeSessionWriter,
   setWindowOverride,
   removeWindowOverride,
   addManuallyUnpinned,
@@ -7,6 +8,8 @@ import {
   clearManuallyUnpinned
 } from './storage.js';
 import { isNewTabUrl, shouldAutoPinTab } from './utils.js';
+
+initializeSessionWriter();
 
 const LOG_PREFIX = '[Always Pinned]';
 const CMD_TOGGLE_WINDOW = 'toggle-window-pin';
