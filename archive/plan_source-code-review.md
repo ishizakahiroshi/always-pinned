@@ -50,7 +50,7 @@
 
 ## 既存 plan との関係（重複回避）
 
-`docs/local/plan_unpin-flow-fixes.md` が「Unpin All フロー」の 3 バグを既に計画化している。本書はそれと**重複しない全体観点**を扱う。重複領域は以下のとおり整理する。
+`docs/local/archive/plan_unpin-flow-fixes.md` が「Unpin All フロー」の 3 バグを既に計画化している。本書はそれと**重複しない全体観点**を扱う。重複領域は以下のとおり整理する。
 
 | 項目 | 既存 plan_unpin-flow-fixes.md | 本書 plan_source-code-review.md |
 |---|---|---|
@@ -243,7 +243,7 @@
 
 ## 関連情報
 
-- 既存計画: `docs/local/plan_unpin-flow-fixes.md`（`manuallyUnpinned` レース / popup トグル尊重 / Unpin All 再ピンを担当）
+- 既存計画: `docs/local/archive/plan_unpin-flow-fixes.md`（`manuallyUnpinned` レース / popup トグル尊重 / Unpin All 再ピンを担当）
 - ストレージ並行性の公式見解: [chromium-extensions: Concurrent update of chrome.storage.local](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/y5hxPcavRfU)
 - `storage.session` / SW ライフサイクル: [chrome.storage API](https://developer.chrome.com/docs/extensions/reference/api/storage) / [The extension service worker lifecycle](https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle)
 - 着手時はまず C1（`windowOverrides` レース）と C2（session 移行）をセットで実装し、`storage.js` 集約ヘルパを既存 plan_unpin-flow-fixes.md の `manuallyUnpinned` 直列化と共有させると重複作業を避けられる
