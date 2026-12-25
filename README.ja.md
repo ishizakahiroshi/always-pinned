@@ -31,7 +31,8 @@
 
 ## インストール
 
-> Chrome Web Store への公開は準備中です。
+> [Chrome ウェブストア](https://chromewebstore.google.com/detail/always-pinned/cpgbmadjjabkmdapeknmnpfmknbncdie)で公開中です。
+> 注: ストア版は、次の版を提出するまで、このリポジトリより古いことがあります。
 
 ### ローカルで読み込む（デベロッパーモード）
 
