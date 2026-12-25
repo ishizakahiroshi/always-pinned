@@ -31,7 +31,8 @@ A Chrome extension that keeps all tabs pinned — automatically. New tabs are pi
 
 ## Installation
 
-> Chrome Web Store listing coming soon.
+> Available on the [Chrome Web Store](https://chromewebstore.google.com/detail/always-pinned/cpgbmadjjabkmdapeknmnpfmknbncdie).
+> Note: the published listing may lag behind this repository until the next release is submitted.
 
 ### Load unpacked (developer mode)
 
